@@ -1,5 +1,3 @@
-# Matthias Hloucha
-
 Data Scientist with a background in Computational and Physical Chemistry and a passion for Digital Art.
 
 ### Focus
